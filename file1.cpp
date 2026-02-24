@@ -10,3 +10,7 @@ int main(){
     cout << umur;
 
 }
+
+int main (){
+
+}
